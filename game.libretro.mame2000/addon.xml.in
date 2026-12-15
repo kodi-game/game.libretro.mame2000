@@ -23,6 +23,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">Arcade (MAME 2000)</summary>
 		<summary lang="cs_CZ">Arkáda (MAME 2000)</summary>
 		<summary lang="da_DK">Arcade (MAME 2000)</summary>
 		<summary lang="en_GB">Arcade (MAME 2000)</summary>
@@ -32,6 +33,7 @@
 		<summary lang="ru_RU">Аркада (MAME 2000)</summary>
 		<summary lang="sv_SE">Arcade (MAME 2000)</summary>
 		<summary lang="zh_CN">街机（MAME 2000）</summary>
+		<description lang="ca_ES">Versió del 2000 de MAME (0.37b5) per a libretro. Compatible amb els conjunts d&apos;iMAME4All/MAME4Droid/MAME 0.37b5.</description>
 		<description lang="cs_CZ">Verze MAME z roku 2000 (0.37b5) pro Libretro. Kompatibilní se sadami iMAME4All/MAME4Droid/MAME 0.37b5.</description>
 		<description lang="da_DK">2000 version af MAME (0.37b5) til libretro. Kompatibel med iMAME4All/MAME4Droid/MAME 0.37b5 sæt.</description>
 		<description lang="de_DE">2000er Version von MAME (0.37b5) für libretro. Kompatibel mit Sets von iMAME4All/MAME4Droid/MAME 0.37b5.</description>
